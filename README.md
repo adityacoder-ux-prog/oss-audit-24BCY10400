@@ -3,7 +3,7 @@
 **Registration Number:** 24BCY10400 
 **Course:** Open Source Software (OSS NGMC)  
 **Chosen Software:** Mozilla Firefox  
-**Repository:** `oss-audit-[24MIM10177]`
+**Repository:** `oss-audit-[24BCY10400]`
 
 ---
 
